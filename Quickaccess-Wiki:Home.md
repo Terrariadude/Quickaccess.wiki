@@ -5,4 +5,5 @@ This wiki will provide information about quickaccess: the time-saving way of get
 
 This wiki has **2 articles** And **1 contributors**
 
-View our articles:
+View our articles (in order of creation):
+[Quickaccess](https://github.com/Terrariadude/Quickaccess/wiki/Quickaccess)
