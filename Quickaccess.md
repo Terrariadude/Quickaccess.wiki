@@ -11,5 +11,6 @@
 
 ## Current changelog:
 
-0.0.0a: Created. Literally nothing but an issue. 
-0.0.1a: Nothing but a README file. Currently working on the code.
+0.0 (alpha test):
+* 0.0.0a: Created. Literally nothing but an issue. 
+* 0.0.1a: Nothing but a README file. Currently working on the code.
